@@ -81,15 +81,12 @@ SuperMart required a centralized dashboard to monitor sales, understand profitab
 - **Delivery Optimization**: 4-day average delivery is decent, but Same Day potential is underutilized.
 - **Payment Mode Shift**: COD still strong—encourage digital modes through offers.
 
-## 📸 Dashboard Preview
-
-![SuperMart Dashboard](https://github.com/atulrahul07/Super-Mart-dashboard/blob/main/Snapshot%20of%20super%20mart%20dashboard.png)
 
 ## 📬 Contact
 
 For questions or collaborations, feel free to reach out:  
-**📧 atulrahul704@gmail.com**  
-**🔗 [LinkedIn](https://www.linkedin.com/in/atul-kumar-pal/)**
+**📧 rk0349831@gmail.com**  
+**🔗 [LinkedIn](https://www.linkedin.com/in/rohit-kumar-44bb6224a/))**
 
 ---
 
